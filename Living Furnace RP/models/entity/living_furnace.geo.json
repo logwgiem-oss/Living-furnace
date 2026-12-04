@@ -1,0 +1,164 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.living_furnace",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "root",
+          "pivot": [
+            0,
+            15,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                8,
+                -8
+              ],
+              "size": [
+                16,
+                16,
+                16
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_arm",
+          "parent": "head",
+          "pivot": [
+            9,
+            18,
+            1
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8,
+                6,
+                -1
+              ],
+              "size": [
+                2,
+                14,
+                3
+              ],
+              "uv": [
+                10,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_arm",
+          "parent": "head",
+          "pivot": [
+            -9,
+            18,
+            1
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10,
+                6,
+                -1
+              ],
+              "size": [
+                2,
+                14,
+                3
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_leg",
+          "parent": "root",
+          "pivot": [
+            3,
+            7,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                2,
+                0,
+                -1
+              ],
+              "size": [
+                3,
+                8,
+                3
+              ],
+              "uv": [
+                32,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_leg",
+          "parent": "root",
+          "pivot": [
+            -3,
+            7,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                0,
+                -1
+              ],
+              "size": [
+                3,
+                8,
+                3
+              ],
+              "uv": [
+                20,
+                32
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
