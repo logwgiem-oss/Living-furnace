@@ -13,6 +13,22 @@
           "transitions": [
             {
               "attacking": "query.is_attacking"
+            },
+            {
+              "to_block": "query.modified_move_speed <= 0.01"
+            }
+          ]
+        },
+        "to_block": {
+          "animations": [
+            "toblock"
+          ],
+          "transitions": [
+            {
+              "attacking": "query.is_attacking"
+            },
+            {
+              "to_entity": "query.modified_move_speed > 0.01"
             }
           ]
         },
@@ -22,7 +38,23 @@
           ],
           "transitions": [
             {
-              "default": "!query.is_attacking"
+              "to_entity": "query.modified_move_speed > 0.01"
+            },
+            {
+              "to_block": "query.modified_move_speed <= 0.01"
+            }
+          ]
+        },
+        "to_entity": {
+          "animations": [
+            "toentity"
+          ],
+          "transitions": [
+            {
+              "attacking": "query.is_attacking"
+            },
+            {
+              "default": "query.all_animations_finished"
             }
           ]
         }
