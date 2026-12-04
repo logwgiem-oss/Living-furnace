@@ -3,7 +3,7 @@
   "header": {
     "name": "Living Furnace RP",
     "description": "Resources for the Living Furnace entity",
-    "uuid": "e94b1d63-2a75-4f08-bc31-85d7a2096e4f",
+    "uuid": "c83f5b14-9e60-4037-bd42-f7a05c93e826",
     "version": [
       1,
       0,
@@ -18,7 +18,7 @@
   "modules": [
     {
       "type": "resources",
-      "uuid": "5f8c2a14-b963-47de-8a52-1d70e4b693cf",
+      "uuid": "d94a6c25-af71-4148-8e53-a8b16da4f937",
       "version": [
         1,
         0,
@@ -28,7 +28,7 @@
   ],
   "dependencies": [
     {
-      "uuid": "c31f8a72-9d46-4b15-ae83-72f0c91d5b64",
+      "uuid": "a61d3f92-7c48-4e15-9b20-d5f83a71c604",
       "version": [
         1,
         0,
