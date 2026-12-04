@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "lf:living_furnace",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/living_furnace"
+      },
+      "geometry": {
+        "default": "geometry.living_furnace"
+      },
+      "animations": {
+        "main": "controller.animation.living_furnace.main",
+        "walk": "animation.living_furnace.walk",
+        "attack": "animation.living_furnace.attack",
+        "toblock": "animation.living_furnace.toblock",
+        "toentity": "animation.living_furnace.toentity"
+      },
+      "scripts": {
+        "animate": [
+          "main"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.living_furnace"
+      ]
+    }
+  }
+}
