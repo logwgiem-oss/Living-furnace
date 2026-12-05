@@ -3,7 +3,7 @@
   "header": {
     "name": "Living Furnace BP",
     "description": "Behavior pack for the Living Furnace entity",
-    "uuid": "a61d3f92-7c48-4e15-9b20-d5f83a71c604",
+    "uuid": "374dc4db-67bb-4ef6-a3c2-edfcc8119ddd",
     "version": [
       1,
       0,
@@ -18,7 +18,7 @@
   "modules": [
     {
       "type": "data",
-      "uuid": "b72e4a03-8d59-4f26-ac31-e6f94b82d715",
+      "uuid": "dc0cca46-41ef-4fef-b7bd-f836c7653dfd",
       "version": [
         1,
         0,
