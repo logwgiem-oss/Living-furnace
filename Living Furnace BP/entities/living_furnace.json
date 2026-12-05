@@ -65,7 +65,8 @@
         "priority": 2,
         "speed_multiplier": 1.1,
         "track_target": true
-      }
+      },
+      "minecraft:rotation_axis_aligned": {}
     }
   }
 }
