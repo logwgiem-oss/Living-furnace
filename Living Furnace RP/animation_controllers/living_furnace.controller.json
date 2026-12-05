@@ -38,10 +38,10 @@
           ],
           "transitions": [
             {
-              "to_entity": "query.modified_move_speed > 0.05"
+              "to_entity": "query.all_animations_finished && query.modified_move_speed > 0.05"
             },
             {
-              "to_block": "query.modified_move_speed <= 0.05"
+              "to_block": "query.all_animations_finished && query.modified_move_speed <= 0.05"
             }
           ]
         },
