@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.living_furnace.rotation_mode": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "disguised": "query.modified_move_speed <= 0.05"
+            }
+          ]
+        },
+        "disguised": {
+          "on_entry": [
+            "@s lf:enable_disguise_rotation"
+          ],
+          "on_exit": [
+            "@s lf:disable_disguise_rotation"
+          ],
+          "transitions": [
+            {
+              "default": "query.modified_move_speed > 0.05"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
