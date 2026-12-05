@@ -5,7 +5,15 @@
       "identifier": "lf:living_furnace",
       "is_spawnable": true,
       "is_summonable": true,
-      "is_experimental": false
+      "is_experimental": false,
+      "animations": {
+        "rotation_mode": "controller.animation.living_furnace.rotation_mode"
+      },
+      "scripts": {
+        "animate": [
+          "rotation_mode"
+        ]
+      }
     },
     "components": {
       "minecraft:type_family": {
@@ -65,8 +73,28 @@
         "priority": 2,
         "speed_multiplier": 1.1,
         "track_target": true
+      }
+    },
+    "component_groups": {
+      "lf:disguise_rotation": {
+        "minecraft:rotation_axis_aligned": {}
+      }
+    },
+    "events": {
+      "lf:enable_disguise_rotation": {
+        "add": {
+          "component_groups": [
+            "lf:disguise_rotation"
+          ]
+        }
       },
-      "minecraft:rotation_axis_aligned": {}
+      "lf:disable_disguise_rotation": {
+        "remove": {
+          "component_groups": [
+            "lf:disguise_rotation"
+          ]
+        }
+      }
     }
   }
 }
