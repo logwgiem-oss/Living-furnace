@@ -2,41 +2,33 @@
   "format_version": "1.10.0",
   "animation_controllers": {
     "controller.animation.living_furnace.main": {
-      "initial_state": "block",
+      "initial_state": "default",
       "states": {
-        "block": {
+        "default": {
           "animations": [
-            "toblock"
-          ],
-          "transitions": [
             {
-              "to_entity": "query.has_target"
+              "walk": "query.modified_move_speed > 0.05"
             }
-          ]
-        },
-        "to_entity": {
-          "animations": [
-            "toentity"
-          ],
-          "transitions": [
-            {
-              "block": "!query.has_target"
-            },
-            {
-              "moving": "query.all_animations_finished"
-            }
-          ]
-        },
-        "moving": {
-          "animations": [
-            "walk"
           ],
           "transitions": [
             {
               "attacking": "query.is_attacking"
             },
             {
-              "block": "!query.has_target"
+              "to_block": "query.modified_move_speed <= 0.05"
+            }
+          ]
+        },
+        "to_block": {
+          "animations": [
+            "toblock"
+          ],
+          "transitions": [
+            {
+              "attacking": "query.is_attacking"
+            },
+            {
+              "to_entity": "query.modified_move_speed > 0.05"
             }
           ]
         },
@@ -46,10 +38,23 @@
           ],
           "transitions": [
             {
-              "block": "!query.has_target"
+              "to_entity": "query.modified_move_speed > 0.05"
             },
             {
-              "moving": "!query.is_attacking && query.has_target"
+              "to_block": "query.modified_move_speed <= 0.05"
+            }
+          ]
+        },
+        "to_entity": {
+          "animations": [
+            "toentity"
+          ],
+          "transitions": [
+            {
+              "attacking": "query.is_attacking"
+            },
+            {
+              "default": "query.all_animations_finished"
             }
           ]
         }
