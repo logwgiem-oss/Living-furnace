@@ -2,46 +2,15 @@
   "format_version": "1.10.0",
   "animation_controllers": {
     "controller.animation.living_furnace.main": {
-      "initial_state": "default",
+      "initial_state": "block",
       "states": {
-        "default": {
-          "animations": [
-            {
-              "walk": "query.modified_move_speed > 0.05"
-            }
-          ],
-          "transitions": [
-            {
-              "attacking": "query.is_attacking"
-            },
-            {
-              "to_block": "query.modified_move_speed <= 0.05"
-            }
-          ]
-        },
-        "to_block": {
+        "block": {
           "animations": [
             "toblock"
           ],
           "transitions": [
             {
-              "attacking": "query.is_attacking"
-            },
-            {
-              "to_entity": "query.modified_move_speed > 0.05"
-            }
-          ]
-        },
-        "attacking": {
-          "animations": [
-            "attack"
-          ],
-          "transitions": [
-            {
-              "to_entity": "query.modified_move_speed > 0.05"
-            },
-            {
-              "to_block": "query.modified_move_speed <= 0.05"
+              "to_entity": "query.has_target"
             }
           ]
         },
@@ -51,10 +20,36 @@
           ],
           "transitions": [
             {
+              "block": "!query.has_target"
+            },
+            {
+              "moving": "query.all_animations_finished"
+            }
+          ]
+        },
+        "moving": {
+          "animations": [
+            "walk"
+          ],
+          "transitions": [
+            {
               "attacking": "query.is_attacking"
             },
             {
-              "default": "query.all_animations_finished"
+              "block": "!query.has_target"
+            }
+          ]
+        },
+        "attacking": {
+          "animations": [
+            "attack"
+          ],
+          "transitions": [
+            {
+              "block": "!query.has_target"
+            },
+            {
+              "moving": "!query.is_attacking && query.has_target"
             }
           ]
         }
